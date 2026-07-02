@@ -4,6 +4,9 @@ const properties = [
 
     title: "Sunset Private Villa",
 
+    address:
+      "Gg. Taman Sari Kuta Jl. Bypass Ngurah Rai No.07, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361, Indonesia",
+
     city: "Kuta",
 
     state: "Bali",
@@ -11,7 +14,7 @@ const properties = [
     country: "Indonesia",
 
     price: 3250,
-
+    rating: 4.9,
     images: [
       "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200",
       "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200",
@@ -19,6 +22,11 @@ const properties = [
       "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200",
       "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200",
     ],
+    bedrooms: 4,
+
+    bathrooms: 3,
+
+    area: 2400,
   },
 ];
 
