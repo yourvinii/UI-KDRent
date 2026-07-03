@@ -27,6 +27,8 @@ const properties = [
     bathrooms: 3,
 
     area: 2400,
+    description:
+      "Experience luxury living in this beautiful beachfront villa located in the heart of Mumbai. This spacious property offers modern interiors, premium amenities, stunning sea views, and easy access to restaurants, shopping centers, and public transport. Perfect for families looking for comfort, elegance, and convenience.",
   },
 ];
 
