@@ -29,6 +29,29 @@ const properties = [
     area: 2400,
     description:
       "Experience luxury living in this beautiful beachfront villa located in the heart of Mumbai. This spacious property offers modern interiors, premium amenities, stunning sea views, and easy access to restaurants, shopping centers, and public transport. Perfect for families looking for comfort, elegance, and convenience.",
+    coordinates: {
+      lat: 19.099,
+      lng: 72.826,
+    },
+
+    nearby: [
+      {
+        place: "Juhu Metro Station",
+        distance: "500 m",
+      },
+      {
+        place: "City Hospital",
+        distance: "800 m",
+      },
+      {
+        place: "Sunrise International School",
+        distance: "1.2 km",
+      },
+      {
+        place: "Phoenix Mall",
+        distance: "2.5 km",
+      },
+    ],
   },
 ];
 
