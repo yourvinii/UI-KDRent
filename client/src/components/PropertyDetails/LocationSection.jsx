@@ -2,17 +2,12 @@ import properties from "../../data/properties";
 
 import { MapPin } from "lucide-react";
 
-import { MapContainer, TileLayer, Marker } from "leaflet";
-
-
+import { MapContainer, TileLayer, Marker } from "react-leaflet";
 
 import "leaflet/dist/leaflet.css";
 
-
-import React from 'react'
-
-const LocationSection = () => {
- const property = properties[0];
+function LocationSection() {
+  const property = properties[0];
 
   return (
     <section className="max-w-7xl mx-auto px-6 py-12">
@@ -100,4 +95,4 @@ const LocationSection = () => {
   );
 }
 
-export default LocationSection
+export default LocationSection;
