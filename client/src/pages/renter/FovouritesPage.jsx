@@ -1,7 +1,9 @@
 import React from "react";
 
 const FovouritesPage = () => {
-  return <div>FovouritesPage</div>;
+  return <div>
+  
+  </div>;
 };
 
 export default FovouritesPage;
